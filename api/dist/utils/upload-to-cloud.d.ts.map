@@ -1,0 +1,1 @@
+{"version":3,"file":"upload-to-cloud.d.ts","sourceRoot":"","sources":["../../src/utils/upload-to-cloud.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,YAAY,EAAE,MAAM,SAAS,CAAC;AAY5C,QAAA,MAAM,aAAa,GAClB,MAAM,YAAY,EAClB,WAAW,MAAM,EACjB,QAAQ,MAAM,EACd,OAAM,MAAM,EACZ,QAAO,MAAM,EACb,OAAM,OAAO,GAAE,OAAO,GAAG,KAAK,GAAG,MAAa,oDAK9C,CAAC;AAEF,eAAe,aAAa,CAAC"}

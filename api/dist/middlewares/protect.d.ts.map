@@ -1,0 +1,1 @@
+{"version":3,"file":"protect.d.ts","sourceRoot":"","sources":["../../src/middlewares/protect.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,OAAO,EAAE,QAAQ,EAAE,YAAY,EAAE,MAAM,SAAS,CAAC;AAU/D,QAAA,MAAM,OAAO,GACZ,KAAK,OAAO,EACZ,KAAK,QAAQ,EACb,MAAM,YAAY,KAChB,OAAO,CAAC,IAAI,CA6Bd,CAAC;AACF,eAAe,OAAO,CAAC"}
