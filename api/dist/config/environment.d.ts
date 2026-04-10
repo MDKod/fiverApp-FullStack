@@ -1,6 +1,7 @@
 export declare const config: {
     PORT: string | number;
     NODE_ENV: "development" | "production";
+    CLIENT_URL: string;
     MONGO_URI: string;
     CLOUD_NAME: string;
     CLOUD_API_KEY: string;

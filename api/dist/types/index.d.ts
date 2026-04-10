@@ -32,4 +32,23 @@ export interface ImageFiles {
     coverImage: File[];
     images: File[];
 }
+export interface Query {
+    category?: string;
+    userId?: string;
+    min?: string;
+    max?: string;
+    search?: string;
+}
+export interface Filters {
+    category?: string;
+    user?: string;
+    packagePrice?: {
+        $gte?: number;
+        $lte?: number;
+    };
+    title?: {
+        $regex: string;
+        $options: string;
+    };
+}
 //# sourceMappingURL=index.d.ts.map

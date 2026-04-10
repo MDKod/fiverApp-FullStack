@@ -6,6 +6,8 @@ import gigRoutes from "./routes/gig.routes.js";
 import { NotFound } from "./utils/errors.js";
 import errorHandler from "./middlewares/error-handler.js";
 import cookieParser from "cookie-parser";
+import { globalLimiter } from "./utils/rate-limit.js";
+import cors from "cors";
 //Veritabanı bağlantısımız var.
 mongoose
     .connect(config.MONGO_URI)
@@ -14,11 +16,12 @@ mongoose
 //Express uyg.oluşturuyoruz.
 const app = express();
 //Middleware.leri tanımlıyoruz.
+app.use(cors({ origin: config.CLIENT_URL, credentials: true }));
 app.use(express.json());
 app.use(cookieParser());
 //Route.ları tanımlıyoruz.
 app.use("/api/auth", authRoutes);
-app.use("/api/gigs", gigRoutes);
+app.use("/api/gigs", globalLimiter, gigRoutes);
 //404 route.u
 app.use((req, res, next) => next(new NotFound()));
 //Global hata mw

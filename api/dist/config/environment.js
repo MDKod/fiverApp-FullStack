@@ -4,6 +4,7 @@ export const config = {
     //Environment değişkenleri
     PORT: process.env.PORT || 3000,
     NODE_ENV: process.env.NODE_ENV,
+    CLIENT_URL: process.env.CLIENT_URL,
     //Database
     MONGO_URI: process.env.MONGO_URI,
     //Cloudinary
